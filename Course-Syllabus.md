@@ -1,4 +1,5 @@
 Dates and topics are subject to change. Reading is assigned on the day specified, and will be discussed in the following class. 
+
 1/21/2026: Introduction 
 * Reading: NBFMG Chapter 0
 
