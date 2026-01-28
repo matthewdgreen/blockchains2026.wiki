@@ -3,7 +3,10 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 1/21/2026: Introduction 
 * Reading: NBFMG Chapter 0
 
-1/26/2026: Crypto Background 
+1/26/2026: 
+* CLASS CANCELED DUE TO SNOW
+
+1/28/2026: Crypto Background 
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 
@@ -21,6 +24,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
 * (Optional) Reading: [Analysis of Bitcoin](https://eprint.iacr.org/2016/454)
+* ASSIGNMENT 1A DUE 2/7/2026
 
 2/9/2026: Mechanics of Bitcoin II 
 * Reading: NBFMG Chapter 3
@@ -37,6 +41,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 2/18/2026: Ethereum and Smart Contracts II
 * Reading: NBFMG Chapter 8
 * Assignment 1b due
+* ASSIGNMENT 1B DUE 2/21/2026
 
 2/23/2026: Ethereum and Smart Contracts III (Solidity etc.)
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
