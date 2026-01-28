@@ -17,7 +17,6 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: NBFMG Chapter 2
 * Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
-* Assignment 1a due
 
 2/4/2026: Mechanics of Bitcoin I
 * Reading: NBFMG Chapter 2
@@ -36,7 +35,6 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 2/16/2026: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 5,8
-* Assignment 1b due
 
 2/18/2026: Ethereum and Smart Contracts II
 * Reading: NBFMG Chapter 8
