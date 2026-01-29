@@ -2,6 +2,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 1/21/2026: Introduction 
 * Reading: NBFMG Chapter 0
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2026/blob/main/Slides/Lecture0.pdf)
 
 1/26/2026: 
 * CLASS CANCELED DUE TO SNOW
@@ -9,57 +10,55 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 1/28/2026: Crypto Background 
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2026/blob/main/Slides/Lecture1.pdf)
 
-1/28/2026: Towards Bitcoin
+2/2/2026: Towards Bitcoin
 * Reading: [Merkle-Damgard Transformation](https://github.com/PratyushRT/blockchainsS21/blob/master/Papers/Merkle-Damgard.pdf)
 
-2/2/2026: Towards Bitcoin II
+2/4/2026: Towards Bitcoin II
 * Reading: NBFMG Chapter 2
 * Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 
-2/4/2026: Mechanics of Bitcoin I
+2/9/2026: Mechanics of Bitcoin I
 * Reading: NBFMG Chapter 2
 * Reading: [Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
 * (Optional) Reading: [Analysis of Bitcoin](https://eprint.iacr.org/2016/454)
 * ASSIGNMENT 1A DUE 2/7/2026
 
-2/9/2026: Mechanics of Bitcoin II 
+2/11/2026: Mechanics of Bitcoin II 
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
 
-2/11/2026: Towards Ethereum
+2/16/2026: Towards Ethereum
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
 
-2/16/2026: Ethereum and Smart Contracts I
+2/18/2026: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 5,8
 
-2/18/2026: Ethereum and Smart Contracts II
+2/23/2026: Ethereum and Smart Contracts II
 * Reading: NBFMG Chapter 8
 * Assignment 1b due
 * ASSIGNMENT 1B DUE 2/21/2026
 
-2/23/2026: Ethereum and Smart Contracts III (Solidity etc.)
+2/25/2026: Ethereum and Smart Contracts III (Solidity etc.)
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
 * (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * Reading: [Merkle Patricia Trie](https://ethereum.org/en/developers/docs/data-structures-and-encoding/patricia-merkle-trie/)
 * Project proposal due
 
-2/25/2026: Smart Contracts contd. & DeFi 
+3/2/2026: Smart Contracts contd. & DeFi 
 * [Jump/Oasis Exploit](https://www.blockworksresearch.com/research/we-do-a-little-counter-exploit)
 
-3/2/2026: DeFi applications
+3/4/2026: DeFi applications
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
 
-3/4/2026: No lecture (projects day)
+3/9/2026: No lecture (projects day)
 
-3/9/2026: Finishing DeFi / Anonymity I
+3/11/2026: Finishing DeFi / Anonymity I
 * Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
-
-3/11/2026: Anonymity II
-* Assignment 2 due
 
 3/16/2026: SPRING BREAK
 
