@@ -11,6 +11,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: NBFMG Chapter 1
 * Reading: [Shafi+Mihir's Notes (Chapter 8 and 10)](https://cseweb.ucsd.edu/~mihir/papers/gb.pdf)
 * [Lecture slides](https://github.com/matthewdgreen/blockchains2026/blob/main/Slides/Lecture1.pdf)
+* [Assignment 1a out](https://github.com/matthewdgreen/blockchains2026/blob/main/Assignments/Assignment_1a.pdf)
 
 2/2/2026: Towards Bitcoin
 * Reading: [Merkle-Damgard Transformation](https://github.com/PratyushRT/blockchainsS21/blob/master/Papers/Merkle-Damgard.pdf)
