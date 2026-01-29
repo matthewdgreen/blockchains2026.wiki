@@ -12,7 +12,7 @@ Overview: This course will cover blockchains and their applications to cryptocur
 
 **Teaching Assistant:**
 * Dorian Liu
-    * Office hours TBD
+    * Office hours Tues at 4:30 - 5:30 @ Malone 307
 
 **Course Assistants:**
 * TBD
