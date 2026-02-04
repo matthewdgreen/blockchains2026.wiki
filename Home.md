@@ -20,9 +20,9 @@ Overview: This course will cover blockchains and their applications to cryptocur
 **Discussion Board:** [Piazza](https://piazza.com/class/mkne53lt5dm482)
 
 **Homeworks and project submissions:** via Gradescope
-* Assignments and midterm (60%, 300 points)
-    * Assignment 1a: 35 points
-    * Assignment 1b: 65 points
+* Assignments and midterm (60%, 300 points, 310 points with extra credits)
+    * Assignment 1a: 40 points
+    * Assignment 1b: 60 points + 10 extra points
     * Assignment 2: 100 points
     * Midterm: 100 points
 * Project (40%, 200 points)
