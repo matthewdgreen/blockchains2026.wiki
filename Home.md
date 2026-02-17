@@ -12,10 +12,14 @@ Overview: This course will cover blockchains and their applications to cryptocur
 
 **Teaching Assistant:**
 * Dorian Liu
-    * Office hours Tues at 4:30 - 5:30 @ Malone 307
+    * Office hours Tuesday: 4:30 - 5:30 @ Malone MSSI Lab
 
 **Course Assistants:**
-* TBD
+* Zeyn Schweyk
+    * Office hours Tuesdays and Thursdays: 3pm-5pm in Malone 122
+* Iason Mihalopoulos
+    * Office hours Tuesdays and Thursdays: 1pm-3pm on zoom https://JHUBlueJays.zoom.us/j/94969628152?pwd=70tpWMkCVtm2hXc4Oiy9nbAdnrFJbH.1
+
 
 **Discussion Board:** [Piazza](https://piazza.com/class/mkne53lt5dm482)
 
