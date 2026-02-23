@@ -32,26 +32,26 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
 
-2/16/2026: Towards Ethereum
+2/16/2026: Mechanics of Bitcoin III
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [ASIC-Boost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
 
-2/18/2026: Ethereum and Smart Contracts I
+2/18/2026: No class
 * Reading: NBFMG Chapter 5,8
 
-2/23/2026: Ethereum and Smart Contracts II
+2/23/2026: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 8
 * Assignment 1b due
-* ASSIGNMENT 1B DUE 2/21/2026
 
-2/25/2026: Ethereum and Smart Contracts III (Solidity etc.)
+2/25/2026: Ethereum and Smart Contracts II (Solidity etc.)
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
 * (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * Reading: [Merkle Patricia Trie](https://ethereum.org/en/developers/docs/data-structures-and-encoding/patricia-merkle-trie/)
-* Project proposal due
+* ASSIGNMENT 1B DUE 2/26/2026
 
 3/2/2026: Smart Contracts contd. & DeFi 
 * [Jump/Oasis Exploit](https://www.blockworksresearch.com/research/we-do-a-little-counter-exploit)
+* Project proposal due
 
 3/4/2026: DeFi applications
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
@@ -60,6 +60,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 3/11/2026: Finishing DeFi / Anonymity I
 * Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
+* Project checkin #1 (schedule with Dorian)
 
 3/16/2026: SPRING BREAK
 
@@ -71,7 +72,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
 
 3/25/2026: Anonymity and Privacy Cont'd
-* Project draft 1 due
+* Project checkin #2 (schedule with Dorian) PARTIAL DRAFT DUE
 
 3/30/2026: ZK proofs / scaling + Alternative Consensus I
 
@@ -83,6 +84,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
   * Submit anonymized paper to HotCRP for peer review
 
 4/8/2026: Midterm (in class)
+* Project checkin #3 (schedule with Dorian) 
 
 4/13/2026: Threshold Cryptography (II) and Oracle Networks
 * Reading: [Chainlink WhitePaper](https://link.smartcontract.com/whitepaper)
