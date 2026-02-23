@@ -15,7 +15,7 @@ The end goal is either a **publishable research paper** or a **solid blockchain 
 - [ ] 5-10 relevant papers/resources identified and skimmed
 - [ ] 1-paragraph problem statement written (what's broken, missing, or unexplored?)
 - [ ] If implementation: target system scoped (what it does, what stack)
-- [ ] Proposal draft started (~half page)
+- [ ] Proposal draft started (1 page)
 - [ ] Sign up your team: see Piazza for sign-up sheet
 
 ---
