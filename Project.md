@@ -2,28 +2,36 @@
 
 The project's primary goal is to improve the state of the art in some parts of the blockchain and cryptocurrency space, and we encourage groups to follow this path. We will also accept projects where the primary contribution is a **systematization of existing knowledge (SoK)**, but projects of this sort will need to reach a higher bar for evaluation. A simple synthesis, just a recreation of other survey papers, a few copy-pasted paragraphs from a collection of papers, etc., will not be accepted. Survey projects should still contribute some new insight.
 
-## Deliverables
-
-| Date | Deliverable |
-|------|-------------|
-| March 2nd | [Project Proposal](#project-proposal) due in Gradescope |
-| March 23rd | [Draft 1](#draft-1) due in Gradescope |
-| April 6th | [Draft 2](#draft-2) due in Gradescope; submit anonymous version to [our HotCRP](https://jhu-blockchains2024.hotcrp.com/) |
-| April 13th | [Peer Review](#peer-review) due (individual assignment); submit to Gradescope and [our HotCRP](https://jhu-blockchains2024.hotcrp.com/) |
-| April 14th - April 27th | [Presentations](#presentation) in class |
-| April 27th | [Final Draft](#final-draft) due in Gradescope |
+The end goal is either a **publishable research paper** or a **solid blockchain application implementation** with an accompanying writeup. All deliverables are submitted on **Gradescope**.
 
 ---
 
-## Project Proposal
+## Checkpoints & Deliverables
+
+### Checkpoint 0 — Feb 23
+**Focus:** Topic selection & proposal drafting
+
+- [ ] Topic chosen with a clear angle (novel contribution or gap in existing work)
+- [ ] 5-10 relevant papers/resources identified and skimmed
+- [ ] 1-paragraph problem statement written (what's broken, missing, or unexplored?)
+- [ ] If implementation: target system scoped (what it does, what stack)
+- [ ] Proposal draft started (~half page)
+- [ ] Sign up your team: see Piazza for sign-up sheet
+
+---
+
+### Checkpoint 1 — March 2 | Deliverable: Project Proposal
+**Focus:** Proposal submission & deep research begins
+
+**Submit to Gradescope:** Project Proposal
 
 Your project proposal must contain the following elements:
 
-1. **Team members**
+1. **Team members (1-3 people per team)**
 2. **A detailed description of what you are investigating**
 3. **Discussion on why your project is novel** (include references to prior work)
 
-The first item shouldn't be too hard. You get to pick your group and we want to know who you picked. This project is a large effort over the entire semester. Pick group members you're still going to want to work with in December.
+The first item shouldn't be too hard. You get to pick your group and we want to know who you picked. This project is a large effort over the entire semester.
 
 The second and third items are a bit trickier. We want to know what you're going to investigate in your project. This project is going to require you to synthesize and create something new. This means that your proposal needs to reference prior work. For example:
 
@@ -31,9 +39,110 @@ The second and third items are a bit trickier. We want to know what you're going
 - Are you addressing a shortcoming of prior work? If so, what is the shortcoming? How are you proposing to remedy it?
 - Is there anything you need to understand or research further before you can begin?
 
-A good proposal will be about **a half page** (not including your bibliography!) in 12pt font, single-spaced. Your proposal should not be more than a full page.
+A good proposal will be about **a half page** (not including your bibliography) in 12pt font, single-spaced. Your proposal should not be more than a full page.
 
 > If you do your proposal right, you've just written most of your prior work section for your paper.
+
+**Criteria:**
+- [ ] Proposal submitted on Gradescope
+- [ ] 5-10 papers read (not just skimmed), key findings noted
+- [ ] Related work section drafted (who did what, what's the gap)
+- [ ] If research: concrete research question(s) or hypothesis defined
+- [ ] If implementation: architecture designed, repo scaffolded, core dependencies chosen
+- [ ] Paper outline with section headers and bullet points for each section
+- [ ] If implementation: basic prototype running (proof of concept)
+- [ ] Sign up for Checkpoint 1 meeting: see Piazza for sign-up sheet
+
+---
+
+### Checkpoint 2 — March 23 | Deliverable: Draft 1
+**Focus:** Substantive progress, show some results
+
+**Submit to Gradescope:** Draft 1
+
+The primary objective of this draft is proof that you are making substantive progress. Substantive progress includes some experimental results, proof sketches, etc. Each project is unique and will be different, but we suggest the following as good baselines:
+
+- **Research project:** 5-7 pages (not including bibliography), 10-15 sources
+- **SoK project:** 10-14 pages (not including bibliography), 20-30 sources
+
+Drafts must be submitted in **USENIX format**. Templates are available from [USENIX](https://www.usenix.org/conferences/author-resources/paper-templates) and [Overleaf](https://www.overleaf.com/latex/templates/usenix-2023/hhvnskcxstwq).
+
+**Criteria:**
+- [ ] Draft 1 submitted on Gradescope (5-7 pages research / 10-14 pages SoK)
+- [ ] 10-15 sources cited
+- [ ] If research: preliminary results, data, or proof sketches included
+- [ ] If implementation: core functionality working, architecture section written
+- [ ] Introduction, related work, and methodology sections solid
+- [ ] Figures/tables/diagrams started (system architecture, data flow, results)
+- [ ] Clear articulation of contribution: "we show/build/prove X"
+- [ ] Sign up for Checkpoint 2 meeting: see Piazza for sign-up sheet
+
+---
+
+### Checkpoint 3 — April 6 | Deliverable: Draft 2
+**Focus:** Polished draft ready for peer review
+
+**Submit to Gradescope:** Draft 2 (including anonymous version for peer review)
+
+Draft 2 should be a **polished rough draft**. You should be comfortable with others reading it and providing feedback, because you will be submitting this for a peer review. The paper should be mostly done.
+
+- **Research project:** 10-13 pages (not including bibliography), 20-30 sources
+- **SoK project:** 20-30 pages (not including bibliography), 40-60 sources
+
+Drafts must be submitted in **USENIX format**.
+
+**Criteria:**
+- [ ] Draft 2 submitted on Gradescope (10-13 pages research / 20-30 pages SoK)
+- [ ] 20-30 sources cited
+- [ ] Anonymous version submitted on Gradescope for peer review
+- [ ] If research: complete results section with analysis/evaluation
+- [ ] If implementation: full system working, benchmarks or evaluation included
+- [ ] All major sections complete (intro, related work, methodology, results, discussion)
+- [ ] Figures/tables polished and referenced properly
+- [ ] Paper tells a coherent story from problem to solution to evaluation
+- [ ] Sign up for Checkpoint 3 meeting: see Piazza for sign-up sheet
+
+---
+
+### Checkpoint 4 — April 13-20 | Deliverable: Peer Review
+**Focus:** Peer review submission, incorporate feedback & prepare presentation
+
+**Submit to Gradescope (April 13):** Peer Review
+
+Each person in the class will be randomly assigned 1-2 projects to read and review according to a set template (template forthcoming). You will be graded on your thoroughness and quality of feedback. **This is an individual assignment.**
+
+**Presentations (April 14 - April 27):** Your group will give a **5-7 minute presentation** in class. Sign ups for time slots are forthcoming.
+
+**Criteria:**
+- [ ] Peer review submitted on Gradescope (April 13)
+- [ ] Peer review feedback on your own paper read and addressed
+- [ ] Weak sections identified and rewritten
+- [ ] If implementation: code cleaned up, README written, reproducible
+- [ ] 5-7 minute presentation prepared (slides done)
+- [ ] Presentation rehearsed at least once
+- [ ] Key talking points: problem, approach, results, takeaway
+- [ ] Near-final draft in progress
+- [ ] Sign up for Checkpoint 4 meeting: see Piazza for sign-up sheet
+
+---
+
+### Checkpoint 5 — April 27 | Deliverable: Final Draft
+**Focus:** Ship it
+
+**Submit to Gradescope:** Final Draft + code/artifacts
+
+Your final draft is your completed and polished project. We intend for this to take the place of your final exam. The ideal final project is a paper that is publishable at an academic blockchain or cryptography conference.
+
+Code or other artifacts associated with your project should also be submitted. Code should be in a state where TAs can easily run/reproduce results by following instructions in a README.
+
+**Criteria:**
+- [ ] Final draft submitted on Gradescope, fully polished
+- [ ] All peer review and TA/prof feedback incorporated
+- [ ] If implementation: code + README submitted, TAs can reproduce results
+- [ ] Paper proofread for grammar, clarity, formatting (USENIX template)
+- [ ] Bibliography complete and properly formatted
+- [ ] If publishable: identified 1-2 target venues (workshop/conference)
+- [ ] Honest self-assessment: is this publishable, or what would it take to get there?
 
 ---
 
@@ -120,7 +229,7 @@ An analysis of stablecoins. Possible new results: Methods of analyzing how stabl
 
 #### Scaling and Data Availability
 
-How do we scale blockchains and ensure that critical transaction data remains available? Many proposals have been offered for this. They include "DA" layers and enhanced scaling proposals. 
+How do we scale blockchains and ensure that critical transaction data remains available? Many proposals have been offered for this. They include "DA" layers and enhanced scaling proposals.
 
 - https://a16zcrypto.com/posts/article/an-overview-of-danksharding-and-a-proposal-for-improvement-of-das/
 - https://ethereum.org/roadmap/danksharding/
@@ -208,7 +317,7 @@ How do we deliver data to blockchains, so that they can see a picture of the wor
 - https://research.chain.link/whitepaper-v1.pdf
 - https://forum.dfinity.org/t/zktls-an-alternative-to-native-https-outcalls-for-private-or-big-data/55352
 
---- 
+---
 
 #### IPFS and Proof of Storage
 
@@ -257,49 +366,3 @@ Vector commitments allow committing to a set of values while hiding them. At the
 #### ZK-SNARKs Trust Models
 
 What sort of trust models have we used for deploying ZK-SNARKs?
-
----
-
-## Draft 1
-
-The primary objective of this draft is proof that you are making substantive progress. Substantive progress includes some experimental results, proof sketches, etc. Each project is unique and will be different, but we suggest the following as good baselines:
-
-- **Research project:** 5-7 pages (not including bibliography), 10-15 sources
-- **SoK project:** 10-14 pages (not including bibliography), 20-30 sources
-
-Drafts must be submitted in **USENIX format**. Templates are available from [USENIX](https://www.usenix.org/conferences/author-resources/paper-templates) and [Overleaf](https://www.overleaf.com/latex/templates/usenix-2023/hhvnskcxstwq).
-
----
-
-## Draft 2
-
-Draft 2 should be a **polished rough draft**. You should be comfortable with others reading it and providing feedback, because you will be submitting this for a peer review. The paper should be mostly done.
-
-We suggest the following as baselines:
-
-- **Research project:** 10-13 pages (not including bibliography), 20-30 sources
-- **SoK project:** 20-30 pages (not including bibliography), 40-60 sources
-
-Again, drafts must be submitted in **USENIX format**.
-
----
-
-## Peer Review
-
-Each group will upload an anonymized version of draft 2 to HotCRP (link forthcoming).
-
-Each person in the class will be randomly assigned 1-2 projects to read and review according to a set template (template forthcoming). You will be graded on your thoroughness and quality of feedback. **This is an individual assignment.**
-
----
-
-## Presentation
-
-Your group will give a **5-7 minute presentation** in class. Sign ups for time slots are forthcoming.
-
----
-
-## Final Draft
-
-Your final draft is your completed and polished project. We intend for this to take the place of your final exam. The ideal final project is a paper that is publishable at an academic blockchain or cryptography conference.
-
-Code or other artifacts associated with your project should also be submitted. Code should be in a state where TAs can easily run/reproduce results by following instructions in a README.
