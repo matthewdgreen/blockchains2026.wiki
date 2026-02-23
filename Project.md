@@ -6,7 +6,7 @@ The project's primary goal is to improve the state of the art in some parts of t
 
 | Date | Deliverable |
 |------|-------------|
-| February 28th | [Project Proposal](#project-proposal) due in Gradescope |
+| March 2nd | [Project Proposal](#project-proposal) due in Gradescope |
 | March 23rd | [Draft 1](#draft-1) due in Gradescope |
 | April 6th | [Draft 2](#draft-2) due in Gradescope; submit anonymous version to [our HotCRP](https://jhu-blockchains2024.hotcrp.com/) |
 | April 13th | [Peer Review](#peer-review) due (individual assignment); submit to Gradescope and [our HotCRP](https://jhu-blockchains2024.hotcrp.com/) |
