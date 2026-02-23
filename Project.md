@@ -118,6 +118,15 @@ An analysis of stablecoins. Possible new results: Methods of analyzing how stabl
 
 ---
 
+#### Scaling and Data Availability
+
+How do we scale blockchains and ensure that critical transaction data remains available? Many proposals have been offered for this. They include "DA" layers and enhanced scaling proposals. 
+
+- https://a16zcrypto.com/posts/article/an-overview-of-danksharding-and-a-proposal-for-improvement-of-das/
+- https://ethereum.org/roadmap/danksharding/
+- https://ethereum.org/developers/docs/scaling/
+
+
 #### Privacy-Preserving Smart Contracts
 
 These proposals of smart contracts provide privacy of transactions (and other actions on the blockchain) from the public view. How do we build them, and how do they fail?
@@ -191,6 +200,15 @@ The Polygon ZKEVM main net is close to launching. Dive into how their ZKEVM work
 - https://wiki.polygon.technology/docs/zkEVM/introduction/
 
 ---
+
+#### On-chain oracles
+
+How do we deliver data to blockchains, so that they can see a picture of the world?
+
+- https://research.chain.link/whitepaper-v1.pdf
+- https://forum.dfinity.org/t/zktls-an-alternative-to-native-https-outcalls-for-private-or-big-data/55352
+
+--- 
 
 #### IPFS and Proof of Storage
 
