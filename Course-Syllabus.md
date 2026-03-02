@@ -15,11 +15,13 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 2/2/2026: Towards Bitcoin
 * Reading: [Merkle-Damgard Transformation](https://github.com/PratyushRT/blockchainsS21/blob/master/Papers/Merkle-Damgard.pdf)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2026/blob/main/Slides/Lecture2.pdf)
 
 2/4/2026: Towards Bitcoin II
 * Reading: NBFMG Chapter 2
 * Reading: [PSL Impossibility](https://lamport.azurewebsites.net/pubs/reaching.pdf)
 * Reading: [Paxos](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2026/blob/main/Slides/Lecture3.pdf)
 
 2/9/2026: Mechanics of Bitcoin I
 * Reading: NBFMG Chapter 2
@@ -27,10 +29,12 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Qureshi: Bitcoin P2P Network](https://nakamoto.com/bitcoins-p2p-network/)
 * (Optional) Reading: [Analysis of Bitcoin](https://eprint.iacr.org/2016/454)
 * ASSIGNMENT 1A DUE 2/7/2026
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2026/blob/main/Slides/Lecture4.pdf)
 
 2/11/2026: Mechanics of Bitcoin II 
 * Reading: NBFMG Chapter 3
 * (Optional) Reading: [Pass-shelat: Micropayments](https://shelat.ccis.neu.edu/dl/micropay2.pdf)
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2026/blob/main/Slides/Lecture5.pdf)
 
 2/16/2026: Mechanics of Bitcoin III
 * Reading: [Selfish-Mining Paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
@@ -42,12 +46,14 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 2/23/2026: Ethereum and Smart Contracts I
 * Reading: NBFMG Chapter 8
 * Assignment 1b due
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2026/blob/main/Slides/Lecture6.pdf)
 
 2/25/2026: Ethereum and Smart Contracts II (Solidity etc.)
 * (Optional) Reading: [Transaction Tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
 * (Optional) Reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * Reading: [Merkle Patricia Trie](https://ethereum.org/en/developers/docs/data-structures-and-encoding/patricia-merkle-trie/)
 * ASSIGNMENT 1B DUE 2/26/2026
+* [Lecture slides](https://github.com/matthewdgreen/blockchains2026/blob/main/Slides/Lecture6.pdf)
 
 3/2/2026: Smart Contracts contd. & DeFi 
 * [Jump/Oasis Exploit](https://www.blockworksresearch.com/research/we-do-a-little-counter-exploit)
