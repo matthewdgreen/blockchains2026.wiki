@@ -62,11 +62,13 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 3/4/2026: DeFi applications
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
 * Assignment 2a out
+* Project proposal checkin (Schedule with Dorian)
 
 3/9/2026: No lecture (projects day)
 
 3/11/2026: Finishing DeFi / Anonymity I
 * Reading: [Anonymity and Concurrency](https://arxiv.org/pdf/1911.09148.pdf)
+* Assignment 2a due
 * Project checkin #1 (schedule with Dorian)
 
 3/16/2026: SPRING BREAK
@@ -79,7 +81,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * (Optional) Reading: [Ouroboros (first version)](https://eprint.iacr.org/2016/889.pdf)
 
 3/25/2026: Anonymity and Privacy Cont'd
-* Project checkin #2 (schedule with Dorian) PARTIAL DRAFT DUE
+* Project checkin #2 (schedule with Dorian)
 
 3/30/2026: ZK proofs / scaling + Alternative Consensus I
 
@@ -88,7 +90,6 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 4/6/2026: TA review session (time and location forthcoming)
 * Project draft 2 due
   * Submit to Gradescope as a group
-  * Submit anonymized paper to HotCRP for peer review
 
 4/8/2026: Midterm (in class)
 * Project checkin #3 (schedule with Dorian) 
