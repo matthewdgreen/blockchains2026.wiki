@@ -61,6 +61,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 3/4/2026: DeFi applications
 * Reading: [More on Zero Knowledge](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
+* Assignment 2a out
 
 3/9/2026: No lecture (projects day)
 
