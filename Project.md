@@ -55,7 +55,7 @@ A good proposal will be about **a half page** (not including your bibliography) 
 
 ---
 
-### Checkpoint 2 — March 23 | Deliverable: Draft 1
+### Checkpoint 2 — March 30 | Deliverable: Draft 1
 **Focus:** Substantive progress, show some results
 
 **Submit to Gradescope:** Draft 1
@@ -79,7 +79,7 @@ Drafts must be submitted in **USENIX format**. Templates are available from [USE
 
 ---
 
-### Checkpoint 3 — April 6 | Deliverable: Draft 2
+### Checkpoint 3 — April 13 | Deliverable: Draft 2
 **Focus:** Polished draft ready for peer review
 
 **Submit to Gradescope:** Draft 2 (including anonymous version for peer review)
@@ -104,17 +104,17 @@ Drafts must be submitted in **USENIX format**.
 
 ---
 
-### Checkpoint 4 — April 13-20 | Deliverable: Peer Review
+### Checkpoint 4 — April 17-27 | Deliverable: Peer Review
 **Focus:** Peer review submission, incorporate feedback & prepare presentation
 
-**Submit to Gradescope (April 13):** Peer Review
+**Submit to Gradescope (April 17):** Peer Review
 
 Each person in the class will be randomly assigned 1-2 projects to read and review according to a set template (template forthcoming). You will be graded on your thoroughness and quality of feedback. **This is an individual assignment.**
 
-**Presentations (April 14 - April 27):** Your group will give a **5-7 minute presentation** in class. Sign ups for time slots are forthcoming.
+**Presentations (April 21 - April 27):** Your group will give a **5-7 minute presentation** in class. Sign ups for time slots are forthcoming.
 
 **Criteria:**
-- [ ] Peer review submitted on Gradescope (April 13)
+- [ ] Peer review submitted on Gradescope (April 17)
 - [ ] Peer review feedback on your own paper read and addressed
 - [ ] Weak sections identified and rewritten
 - [ ] If implementation: code cleaned up, README written, reproducible
