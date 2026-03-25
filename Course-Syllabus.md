@@ -84,24 +84,25 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Project checkin #2 (schedule with Dorian)
 
 3/30/2026: ZK proofs / scaling + Alternative Consensus I
+* Project draft 1 due
+  * Submit to Gradescope as a group
 
 4/1/2026: Key Management and Threshold Cryptography
-
-4/6/2026: TA review session (time and location forthcoming)
-* Project draft 2 due
-  * Submit to Gradescope as a group
 
 4/8/2026: Midterm (in class)
 * Project checkin #3 (schedule with Dorian) 
 
 4/13/2026: Threshold Cryptography (II) and Oracle Networks
 * Reading: [Chainlink WhitePaper](https://link.smartcontract.com/whitepaper)
+* Project draft 2 due
+  * Submit to Gradescope as a group
 
-4/15/1026: TBD
+4/15/2026: TBD
+* Peer review due 4/17/2026
 
 4/20/2026: Group Presentations - I
 
-4/22/2026: Group Presentations - II 
+4/22/2026: Group Presentations - II
 
 4/27/2026: Group Presentations - III
 * Project final draft due
