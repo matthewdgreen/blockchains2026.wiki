@@ -79,12 +79,12 @@ Drafts must be submitted in **USENIX format**. Templates are available from [USE
 
 ---
 
-### Checkpoint 3 — April 13 | Deliverable: Draft 2
+### Checkpoint 3 — April 26 | Deliverable: Draft 2
 **Focus:** Polished draft ready for peer review
 
-**Submit to Gradescope:** Draft 2 (including anonymous version for peer review)
+**Submit to Gradescope:** Draft 2 (anonymized for peer review)
 
-Draft 2 should be a **polished rough draft**. You should be comfortable with others reading it and providing feedback, because you will be submitting this for a peer review. The paper should be mostly done.
+Draft 2 should be a **polished rough draft**. You should be comfortable with others reading it and providing feedback, because you will be submitting this for peer review. The paper should be mostly done. **Please anonymize your submission** by removing all author names and identifying information.
 
 - **Research project:** 10-13 pages (not including bibliography), 20-30 sources
 - **SoK project:** 20-30 pages (not including bibliography), 40-60 sources
@@ -94,55 +94,46 @@ Drafts must be submitted in **USENIX format**.
 **Criteria:**
 - [ ] Draft 2 submitted on Gradescope (10-13 pages research / 20-30 pages SoK)
 - [ ] 20-30 sources cited
-- [ ] Anonymous version submitted on Gradescope for peer review
+- [ ] Submission is anonymized (no author names or identifying information)
 - [ ] If research: complete results section with analysis/evaluation
 - [ ] If implementation: full system working, benchmarks or evaluation included
 - [ ] All major sections complete (intro, related work, methodology, results, discussion)
 - [ ] Figures/tables polished and referenced properly
 - [ ] Paper tells a coherent story from problem to solution to evaluation
-- [ ] Sign up for Checkpoint 3 meeting: see Piazza for sign-up sheet
 
 ---
 
-### Checkpoint 4 — April 17-27 | Deliverable: Peer Review
-**Focus:** Peer review submission, incorporate feedback & prepare presentation
+### Checkpoint 4 — May 10 | Deliverable: Peer Review + Final Paper
+**Focus:** Peer review, incorporate feedback, final submission
 
-**Submit to Gradescope (April 17):** Peer Review
+**Submit to Gradescope:** Peer Review + Final Draft + code/artifacts
+
+**If you are graduating in May, please submit your final paper earlier to ensure timely grading.**
+
+#### Peer Review
 
 Each person in the class will be randomly assigned 1-2 projects to read and review according to a set template (template forthcoming). You will be graded on your thoroughness and quality of feedback. **This is an individual assignment.**
 
-**Presentations (April 21 - April 27):** Your group will give a **5-7 minute presentation** in class. Sign ups for time slots are forthcoming.
+#### Presentations (April 21 - April 27)
 
-**Criteria:**
-- [ ] Peer review submitted on Gradescope (April 17)
-- [ ] Peer review feedback on your own paper read and addressed
-- [ ] Weak sections identified and rewritten
-- [ ] If implementation: code cleaned up, README written, reproducible
-- [ ] 5-7 minute presentation prepared (slides done)
-- [ ] Presentation rehearsed at least once
-- [ ] Key talking points: problem, approach, results, takeaway
-- [ ] Near-final draft in progress
-- [ ] Sign up for Checkpoint 4 meeting: see Piazza for sign-up sheet
+Your group will give a **5-7 minute presentation** in class. Sign ups for time slots are on Piazza. Attendance during presentation days is required for peer review.
 
----
-
-### Checkpoint 5 — April 27 | Deliverable: Final Draft
-**Focus:** Ship it
-
-**Submit to Gradescope:** Final Draft + code/artifacts
+#### Final Paper
 
 Your final draft is your completed and polished project. We intend for this to take the place of your final exam. The ideal final project is a paper that is publishable at an academic blockchain or cryptography conference.
 
 Code or other artifacts associated with your project should also be submitted. Code should be in a state where TAs can easily run/reproduce results by following instructions in a README.
 
 **Criteria:**
+- [ ] Peer review submitted on Gradescope
+- [ ] Peer review feedback on your own paper read and addressed
 - [ ] Final draft submitted on Gradescope, fully polished
 - [ ] All peer review and TA/prof feedback incorporated
 - [ ] If implementation: code + README submitted, TAs can reproduce results
 - [ ] Paper proofread for grammar, clarity, formatting (USENIX template)
 - [ ] Bibliography complete and properly formatted
+- [ ] 5-7 minute presentation prepared and delivered
 - [ ] If publishable: identified 1-2 target venues (workshop/conference)
-- [ ] Honest self-assessment: is this publishable, or what would it take to get there?
 
 ---
 
@@ -235,6 +226,7 @@ How do we scale blockchains and ensure that critical transaction data remains av
 - https://ethereum.org/roadmap/danksharding/
 - https://ethereum.org/developers/docs/scaling/
 
+---
 
 #### Privacy-Preserving Smart Contracts
 
